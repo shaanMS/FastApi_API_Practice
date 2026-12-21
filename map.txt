@@ -17,3 +17,10 @@ Cross Origin
 ORM - SQLAlchemy
 
 Migrations -- Alembic
+
+
+Web server
+HTTP Server
+
+SSl Certificate
+
