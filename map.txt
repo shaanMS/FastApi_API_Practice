@@ -8,3 +8,8 @@ Design Pattern
 
 
 
+OPen ID connect 
+Owasp
+
+Cross Origin
+
