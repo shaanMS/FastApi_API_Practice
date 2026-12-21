@@ -24,3 +24,33 @@ HTTP Server
 
 SSl Certificate
 
+==============================================
+
+
+
+
+Category	Technologies
+Language	Python, Type Hints, OOP
+Backend	FastAPI, Starlette, Pydantic
+Database	PostgreSQL, MySQL
+ORM	SQLAlchemy, SQLModel
+Database migration	Alembic
+Cache	Redis
+Authentication	JWT, OAuth2, OpenID Connect
+Async processing	asyncio, Celery, ARQ
+Message broker	RabbitMQ, Kafka
+API communication	REST, WebSocket, gRPC
+Testing	Pytest, HTTPX
+Containerization	Docker
+Orchestration	Kubernetes
+Web server	Uvicorn, Gunicorn
+Reverse proxy	Nginx
+CI/CD	GitHub Actions
+Cloud	AWS, Azure, GCP
+Monitoring	Prometheus, Grafana
+Logging	Python logging, Loki, ELK
+Documentation	OpenAPI, Swagger
+
+
+
+==================================================
