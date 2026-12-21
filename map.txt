@@ -14,3 +14,6 @@ Owasp
 Cross Origin
 
 
+ORM - SQLAlchemy
+
+Migrations -- Alembic
