@@ -4,7 +4,7 @@ Types Of API
 Api Standard Architecture
 Design Pattern 
 
-
+ 
      
    
 
